@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounts — PocketBank</title><meta name="description" content="Current, Savings and Student accounts compared — rates, fees and a deposit calculator.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%231447c8'/><circle cx='50' cy='50' r='18' fill='%23b9e62e'/></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="siteHeader"></div>
+
+<section class="hero" style="padding:52px 0 40px"><div class="wrap">
+ <span class="eyebrow">Accounts</span><h1>An account for <span class="hl">every stage</span> of life</h1>
+ <p class="lead">Open in 5 minutes with your NID. No branch visit, no hidden charges — every fee is published.</p>
+ <div class="toolbar" style="max-width:340px;margin-top:20px"><select id="acctSort" aria-label="Sort accounts">
+  <option value="name">Sort: name</option><option value="rate">Sort: profit rate (high first)</option></select></div>
+</div></section>
+<section style="padding-top:10px"><div class="wrap"><div class="grid3" id="acctGrid">
+ <div class="card" data-name="Pocket Current" data-rate="2.5"><div class="ic">💳</div><h3>Pocket Current</h3>
+  <p style="font-size:1.8rem;font-weight:900;color:var(--blue);margin:8px 0">2.50% <small style="font-size:.9rem;color:var(--muted)">yearly profit</small></p>
+  <p>Everyday spending with a free first-year debit card and instant transfers.</p>
+  <ul class="checks"><li>Free PocketBank transfers, unlimited</li><li>No monthly fee with ৳5,000 average balance</li><li>Cheque book and salary account support</li><li>ATM limit ৳1,00,000/day</li></ul>
+  <a class="btn" href="signup.html">Open Current account</a></div>
+ <div class="card" data-name="Pocket Savings" data-rate="6.75"><div class="ic">🐷</div><h3>Pocket Savings</h3>
+  <p style="font-size:1.8rem;font-weight:900;color:var(--blue);margin:8px 0">6.75% <small style="font-size:.9rem;color:var(--muted)">yearly profit</small></p>
+  <p>Our highest rate, paid monthly. Round up card payments into savings automatically.</p>
+  <ul class="checks"><li>Profit credited every month</li><li>Savings goals with auto-deposit</li><li>No maintenance fee, ever</li><li>Withdraw anytime — no lock-in</li></ul>
+  <a class="btn lime" href="signup.html">Open Savings account</a></div>
+ <div class="card" data-name="Pocket Student" data-rate="4"><div class="ic">🎓</div><h3>Pocket Student</h3>
+  <p style="font-size:1.8rem;font-weight:900;color:var(--blue);margin:8px 0">4.00% <small style="font-size:.9rem;color:var(--muted)">yearly profit</small></p>
+  <p>For ages 16–25. Zero fees, a card that works online, and study-goal pots.</p>
+  <ul class="checks"><li>Zero fees on everything</li><li>Free transfers to family &amp; campus</li><li>Virtual card for online courses</li><li>Guardian view for under-18s</li></ul>
+  <a class="btn" href="signup.html">Open Student account</a></div>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap">
+ <div class="card"><h2>What could your deposit grow to?</h2>
+ <div class="form-grid" style="margin:18px 0">
+  <label>Deposit amount: <b id="depOut">৳1,00,000</b><input type="range" id="depAmount" min="5000" max="1000000" step="5000" value="100000"></label>
+  <label>Keep it for: <b id="depYearsOut">3 years</b><input type="range" id="depYears" min="1" max="15" step="1" value="3"></label></div>
+ <div style="overflow-x:auto"><table id="depTable"><thead><tr><th>Account</th><th>Rate</th><th>Profit earned</th><th>Total at the end</th></tr></thead><tbody></tbody></table></div>
+ <p class="small" style="margin-top:12px">Profit compounds yearly for this estimate; Savings profit is actually paid monthly, so real returns are a little higher. Rates can change with notice.</p></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap split">
+ <img class="rounded" src="images/student.jpg" alt="A student working on a laptop outdoors">
+ <div><h2>Opening takes 5 minutes</h2>
+ <ul class="checks"><li>Your NID number and a photo of the card</li><li>A mobile number in your own name</li><li>A quick selfie to confirm it's you</li><li>Account number + virtual card instantly</li></ul>
+ <a class="btn lime" href="signup.html">Start now — it's free</a>
+ <p class="small" style="margin-top:12px">Prefer a person? Visit any of 64 district service points or call 16247.</p></div>
+</div></section>
+
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>

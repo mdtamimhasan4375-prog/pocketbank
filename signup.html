@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open an account — PocketBank</title><meta name="description" content="Open a free PocketBank account in 5 minutes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%231447c8'/><circle cx='50' cy='50' r='18' fill='%23b9e62e'/></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="siteHeader"></div>
+<section><div class="auth-wrap"><div class="card">
+<h2>Open your account 🎉</h2><p style="color:var(--muted)">Free forever basics, 5 minutes, no branch visit.</p>
+<div class="error" id="formError"></div>
+<form id="signupForm"><div class="form-grid">
+ <label class="full">Full name (as on NID)<input id="suName" autocomplete="name" required></label>
+ <label>Email<input id="suEmail" type="email" autocomplete="email" required></label>
+ <label>Mobile number<input id="suPhone" inputmode="tel" placeholder="01712345678" required></label>
+ <label>Password<input id="suPw" type="password" autocomplete="new-password" required></label>
+ <label>Type it again<input id="suPw2" type="password" autocomplete="new-password" required></label>
+ <label class="full">Account type<select id="suAccount">
+  <option value="current">Pocket Current — everyday spending</option>
+  <option value="savings">Pocket Savings — 6.75% profit</option>
+  <option value="student">Pocket Student — zero fees, ages 16–25</option></select></label>
+</div>
+<label style="display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-weight:500">
+ <input type="checkbox" id="suAgree" style="width:auto;margin-top:4px">
+ <span>I agree to the account terms and confirm the mobile number is registered in my name.</span></label>
+<button class="btn lime" style="width:100%;margin-top:18px">Open my free account</button></form>
+<p style="text-align:center;color:var(--muted);margin-top:16px">Already with us? <a href="login.html"><b>Log in</b></a></p>
+</div></div></section>
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>

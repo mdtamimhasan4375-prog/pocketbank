@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fees & limits — PocketBank</title><meta name="description" content="Every PocketBank fee and limit, published in one searchable table.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%231447c8'/><circle cx='50' cy='50' r='18' fill='%23b9e62e'/></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="siteHeader"></div>
+
+<section class="hero" style="padding:52px 0 40px"><div class="wrap">
+ <span class="eyebrow">Fees &amp; limits</span><h1>Every fee, <span class="hl">in the open</span></h1>
+ <p class="lead">If a charge isn't on this page, we don't charge it. Search anything — “transfer”, “ATM”, “card”.</p>
+</div></section>
+<section style="padding-top:10px"><div class="wrap">
+ <div class="toolbar"><input id="feeSearch" type="search" placeholder="Search fees…" aria-label="Search fees">
+ <select id="feeCat" aria-label="Fee category"><option>All</option><option>Transfers</option><option>Payments</option><option>Cards</option><option>Accounts</option><option>Cash</option></select></div>
+ <p class="small" id="feeCount"></p>
+ <div style="overflow-x:auto"><table id="feeTable"><thead><tr><th>Service</th><th>Category</th><th>Fee</th><th>Limit</th></tr></thead><tbody></tbody></table></div>
+ <p class="small" style="margin-top:14px">Fees include VAT where applicable. We give 30 days' notice in the app and by SMS before any fee changes.</p>
+</div></section>
+
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>

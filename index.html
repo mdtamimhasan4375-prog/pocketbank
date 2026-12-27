@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile banking for Bangladesh — PocketBank</title><meta name="description" content="Send money, pay bills, recharge and save — your whole bank in your pocket.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%231447c8'/><circle cx='50' cy='50' r='18' fill='%23b9e62e'/></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="siteHeader"></div>
+
+<section class="hero"><div class="wrap hero-grid">
+ <div>
+  <span class="eyebrow">🇧🇩 Built for Bangladesh · 2.4 million customers</span>
+  <h1>Your whole bank, <span class="hl">in your pocket.</span></h1>
+  <p class="lead">Send money to Amma in seconds, pay every bill from your sofa, recharge any phone, and watch your savings grow at 6.75% — all from one calm, clear app. No branch queues. No confusing fees.</p>
+  <div class="hero-cta"><a class="btn lime" href="signup.html">Open a free account →</a><a class="btn ghost" href="products.html">See accounts</a></div>
+  <div class="stats"><div><b>2.4M+</b><span>customers</span></div><div><b>৳0</b><span>PocketBank transfers</span></div><div><b>6.75%</b><span>savings profit</span></div><div><b>4.8★</b><span>app rating</span></div></div>
+ </div>
+ <div class="phone" aria-label="PocketBank app preview"><div class="phone-screen">
+  <div class="ps-head"><div><small>Assalamu alaikum</small><b>Ariful Islam</b></div><div class="avatar">A</div></div>
+  <div class="balance-card"><small>Total balance · all accounts</small>
+   <div class="balance-amt" id="heroBalance">৳84,250 <button class="eye" id="heroEye" aria-label="Show or hide balance">👁️</button></div>
+   <small>▲ ৳12,400 this month · Savings earning 6.75%</small></div>
+  <div class="quick">
+   <a href="dashboard.html?tab=send"><i>↗️</i>Send</a><a href="dashboard.html?tab=pay"><i>🧾</i>Pay bills</a>
+   <a href="dashboard.html?tab=pay"><i>📱</i>Recharge</a><a href="dashboard.html?tab=goals"><i>🐷</i>Goals</a></div>
+  <div class="ps-tx"><b>Recent activity</b>
+   <div class="row"><span>💼 Salary — December</span><span class="pos">+৳68,500</span></div>
+   <div class="row"><span>↗️ Transfer to Amma</span><span class="neg">−৳15,000</span></div>
+   <div class="row"><span>🧾 Electricity bill</span><span class="neg">−৳1,850</span></div>
+   <div class="row"><span>📱 Mobile recharge</span><span class="neg">−৳200</span></div></div>
+  <p style="text-align:center;margin:16px 0 0"><a class="btn sm" href="dashboard.html">Try the app →</a></p>
+ </div></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="section-head"><h2>Everything money, one app</h2><p>The six things you do every week, each finished in under a minute.</p></div>
+ <div class="grid3">
+  <div class="card"><div class="ic">↗️</div><h3>Send money instantly</h3><p>Free between PocketBank accounts, ৳15 flat to any other bank. Saved people, one-tap repeat, instant confirmation.</p><p style="margin-top:12px"><a href="dashboard.html?tab=send">Send money →</a></p></div>
+  <div class="card"><div class="ic">🧾</div><h3>Pay every bill</h3><p>Electricity, gas, water, internet and TV — with due-date reminders so you never pay a late fee again.</p><p style="margin-top:12px"><a href="dashboard.html?tab=pay">Pay a bill →</a></p></div>
+  <div class="card"><div class="ic">📱</div><h3>Recharge any phone</h3><p>Prepaid and postpaid for every operator, from ৳20. Save family numbers and recharge them in two taps.</p><p style="margin-top:12px"><a href="dashboard.html?tab=pay">Recharge now →</a></p></div>
+  <div class="card"><div class="ic">🐷</div><h3>Savings goals</h3><p>Eid shopping, a new laptop, that Cox's Bazar trip — name it, set a target, add money whenever you like.</p><p style="margin-top:12px"><a href="dashboard.html?tab=goals">Start a goal →</a></p></div>
+  <div class="card"><div class="ic">💳</div><h3>Cards you control</h3><p>Freeze instantly, set daily limits, switch online payments on or off — right from the app, any hour.</p><p style="margin-top:12px"><a href="cards.html">See cards →</a></p></div>
+  <div class="card"><div class="ic">📊</div><h3>Know where it goes</h3><p>Every taka sorted by category, with a monthly summary and one-tap statement download.</p><p style="margin-top:12px"><a href="dashboard.html?tab=activity">See activity →</a></p></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+ <img class="rounded" src="images/family-home.jpg" alt="A family relaxing together at home">
+ <div><span class="eyebrow">For families</span><h2 style="margin-top:14px">Money home, without the worry</h2>
+ <p class="lead">Remittance from abroad lands straight in PocketBank — free, with the 2.5% government incentive added automatically. Your family sees it the moment it arrives.</p>
+ <ul class="checks"><li>Free remittance receiving, 24/7</li><li>Cash out at 18,000+ agent points nationwide</li><li>Instant SMS + app notification for every taka</li><li>Student accounts with zero fees for your children</li></ul>
+ <a class="btn" href="products.html">Compare accounts</a></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="card"><div class="split">
+  <div><span class="eyebrow">Savings calculator</span><h2 style="margin-top:12px">Small amounts, real growth</h2>
+   <p style="color:var(--muted)">At 6.75% yearly profit, paid monthly into Pocket Savings.</p>
+   <label>Save every month: <b id="saveMonthlyOut">৳5,000/month</b>
+   <input type="range" id="saveMonthly" min="500" max="50000" step="500" value="5000"></label>
+   <label style="margin-top:14px">For: <b id="saveYearsOut">5 years</b>
+   <input type="range" id="saveYears" min="1" max="20" step="1" value="5"></label></div>
+  <div style="text-align:center"><small style="color:var(--muted)">You could have</small>
+   <div id="saveResult" style="font-size:2.6rem;font-weight:900;color:var(--blue)">৳0</div>
+   <p>You put in <b id="saveDeposited">৳0</b> · Profit adds <b id="saveProfit" class="pos">৳0</b></p>
+   <a class="btn lime" href="signup.html">Start saving today</a></div>
+ </div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="section-head"><h2>Loved across Bangladesh</h2><p>From Narail to Chattogram, people bank with PocketBank every day.</p></div>
+ <div class="grid4">
+  <div class="card review"><img src="images/customer-woman.jpg" alt="Sharmin Akter"><p class="stars">★★★★★</p><p>“Salary lands, I send Amma her share before my tea gets cold. The free transfer alone saves me hundreds every month.”</p><p><b>Sharmin Akter</b><br><small style="color:var(--muted)">Teacher, Rajshahi</small></p></div>
+  <div class="card review"><img src="images/customer-man.jpg" alt="Rakib Hasan"><p class="stars">★★★★★</p><p>“I froze my card from a rickshaw when I thought I'd lost it, unfroze it at home. That control is why I stay.”</p><p><b>Rakib Hasan</b><br><small style="color:var(--muted)">Shop owner, Narail</small></p></div>
+  <div class="card review"><img src="images/customer-woman2.jpg" alt="Nusrat Jahan"><p class="stars">★★★★★</p><p>“My Eid goal filled up from round-ups I never noticed. First time saving actually felt easy.”</p><p><b>Nusrat Jahan</b><br><small style="color:var(--muted)">Designer, Dhaka</small></p></div>
+  <div class="card review"><img src="images/customer-man2.jpg" alt="Tanvir Ahmed"><p class="stars">★★★★★</p><p>“Remittance from my brother in Dubai arrives in minutes, incentive included. No more bank queues for Abba.”</p><p><b>Tanvir Ahmed</b><br><small style="color:var(--muted)">Student, Sylhet</small></p></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+ <div><span class="eyebrow">Security first</span><h2 style="margin-top:14px">Calm, because it's protected</h2>
+ <ul class="checks"><li>Biometric + PIN login, device binding</li><li>Instant alerts for every transaction</li><li>Freeze any card in one tap, day or night</li><li>Deposits protected up to ৳2,00,000 per depositor</li><li>We will <b>never</b> ask for your PIN or password</li></ul>
+ <a class="btn ghost" href="faq.html">Read security answers</a></div>
+ <img class="rounded" src="images/phone-hand.jpg" alt="Holding a phone with banking apps">
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="section-head"><h2>Questions, answered</h2></div>
+ <div class="faq-item"><button class="faq-q"><span>How long does opening an account take?</span><span>+</span></button><div class="faq-a">About 5 minutes with your NID and mobile number. Your account number and virtual card work immediately; the physical debit card arrives in 3–5 working days.</div></div>
+ <div class="faq-item"><button class="faq-q"><span>Are transfers really free?</span><span>+</span></button><div class="faq-a">PocketBank-to-PocketBank transfers are always free and instant. Sending to another bank costs a flat ৳15 instantly, or ৳5 on the regular route. Every fee is listed on our <a href="fees.html">fees page</a> — no surprises.</div></div>
+ <div class="faq-item"><button class="faq-q"><span>Can I use PocketBank without a smartphone app?</span><span>+</span></button><div class="faq-a">Yes — everything works right here in your browser, and USSD banking (*247#) covers balance, transfers and recharge on any phone.</div></div>
+ <div class="card" style="margin-top:26px"><div class="split">
+  <div><h3>📬 Pocket Tips, every Friday</h3><p>One short email: a savings trick, a fee to avoid, and the week's best cashback. No spam, unsubscribe anytime.</p></div>
+  <form id="newsletterForm" style="display:flex;gap:10px;flex-wrap:wrap"><input id="nlEmail" type="email" placeholder="you@example.com" style="flex:1;margin:0;min-width:200px" aria-label="Email address"><button class="btn">Join free</button></form>
+ </div></div>
+ <div style="text-align:center;margin-top:34px"><h2>Ready when you are</h2>
+ <p style="color:var(--muted)">Join 2.4 million people banking from their pocket.</p>
+ <div class="hero-cta" style="justify-content:center"><a class="btn lime" href="signup.html">Open a free account</a>
+ <button class="btn ghost" data-app-btn>📱 Get the Android app</button><button class="btn ghost" data-app-btn>🍎 Get the iPhone app</button></div></div>
+</div></section>
+
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>

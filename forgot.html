@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forgot password — PocketBank</title><meta name="description" content="Reset your PocketBank password with a 6-digit code.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%231447c8'/><circle cx='50' cy='50' r='18' fill='%23b9e62e'/></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="siteHeader"></div>
+<section><div class="auth-wrap"><div class="card">
+<h2>Forgot your password?</h2><p style="color:var(--muted)">Enter your account email and we'll send a 6-digit reset code. It stays valid for 15 minutes.</p>
+<div class="error" id="formError"></div>
+<form id="forgotForm">
+ <label>Email<input id="fgEmail" type="email" autocomplete="email" required></label>
+ <div id="fgStep2" style="display:none">
+  <label style="margin-top:14px">6-digit code<input id="fgCode" inputmode="numeric" maxlength="6"></label>
+  <label style="margin-top:14px">New password<input id="fgPw" type="password" autocomplete="new-password"></label>
+  <label style="margin-top:14px">Type it again<input id="fgPw2" type="password" autocomplete="new-password"></label>
+ </div>
+ <button class="btn" style="width:100%;margin-top:20px">Continue</button></form>
+<p style="text-align:center;margin-top:16px"><a href="login.html">Back to log in</a></p>
+</div></div></section>
+<div id="siteFooter"></div>
+<script src="app.js"></script></body></html>
